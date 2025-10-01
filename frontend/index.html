@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mini-Dashboard - Usuarios, Apps y Contratos</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+<body>
+    <div class="container">
+        <h1>Mini-Dashboard</h1>
+        
+        <!-- Sección de KPIs -->
+        <section class="kpis">
+            <div class="kpi-card">
+                <h2>Total Usuarios</h2>
+                <p id="total-users">Cargando...</p>
+            </div>
+            <div class="kpi-card">
+                <h2>Total Apps</h2>
+                <p id="total-apps">Cargando...</p>
+            </div>
+            <div class="kpi-card">
+                <h2>Total Contratos</h2>
+                <p id="total-contracts">Cargando...</p>
+            </div>
+            <div class="kpi-card">
+                <h2>Valor Total Contratos</h2>
+                <p id="valor-total">$Cargando...</p>
+            </div>
+        </section>
+        
+        <!-- Sección de Gráfica -->
+        <section class="chart-section">
+            <h2>Contratos por App</h2>
+            <canvas id="contractsChart" width="400" height="200"></canvas>
+        </section>
+    </div>
+    
+    <script src="app.js"></script>
+</body>
+</html>
